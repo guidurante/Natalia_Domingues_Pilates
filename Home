@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Natalia Domingues | Clinical Pilates</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>NATALIA DOMINGUES</h1>
+            <p class="tagline">CLINICAL PILATES INSTRUCTOR</p>
+        </div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="booking.html">Book Now</a>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <h2>Transform Your Body & Mind</h2>
+            <p>Specialized Clinical Pilates in Sydney, Illawarra & Online</p>
+            <a href="booking.html" class="btn">Book a Session</a>
+        </section>
+    </main>
+    <footer>
+        <div class="contact-banner">
+            <div class="contact-item">
+                <span class="contact-label">Phone</span>
+                <a href="tel:0403144808">0403 144 808</a>
+            </div>
+            <div class="contact-item">
+                <span class="contact-label">Email</span>
+                <a href="mailto:nataliadpilates@gmail.com">nataliadpilates@gmail.com</a>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2025 Natalia Domingues Pilates</p>
+    </footer>
+</body>
+</html>
